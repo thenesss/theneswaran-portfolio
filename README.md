@@ -29,3 +29,6 @@ Open `index.html` in a browser.
 
 ## Contact
 Email: thenesking414@gmail.com
+
+
+Latest update: the Shadow of Justice project page includes a Game Designer contribution showcase, three original Blender low-poly asset screenshots, the project poster, the team T-shirt design, and separate Week 13 evidence for the online meeting, game interface, and trailer.
