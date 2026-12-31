@@ -26,3 +26,13 @@ body{background:radial-gradient(ellipse at 78% 12%,#1b1740 0%,transparent 32%),r
 .logbook-feature-copy p{font-size:12px;color:#a7b2c7;max-width:720px}
 .logbook-feature-arrow{font-size:26px;color:#66e5ed}
 @media(max-width:760px){.portfolio-project-grid{grid-template-columns:1fr}.portfolio-project-art{height:205px}.logbook-feature{grid-template-columns:1fr 25px;gap:12px}.logbook-feature-mark{font-size:28px}.logbook-feature-copy{grid-column:1}.logbook-feature-arrow{grid-column:2;grid-row:1}.portfolio-project-copy p{min-height:0}}
+
+
+/* Additional portfolio glow and refined project interactions */
+.portfolio-project-card, .logbook-feature, .about-card, .skill-card {
+  transition: transform .25s ease, border-color .25s ease, box-shadow .25s ease;
+}
+.portfolio-project-card:hover, .logbook-feature:hover, .about-card:hover, .skill-card:hover {
+  border-color: rgba(94, 220, 246, .48);
+  box-shadow: 0 0 28px rgba(74, 117, 255, .13), 0 20px 55px rgba(0,0,0,.22);
+}
